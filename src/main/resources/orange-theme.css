@@ -1,0 +1,93 @@
+/* --- ГЛОБАЛЬНІ НАЛАШТУВАННЯ ТА ВИМКНЕННЯ СИНІХ РАМОК --- */
+.root {
+    -fx-background-color: #ffffff;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+.root *:focused {
+    -fx-focus-color: transparent !important;
+    -fx-faint-focus-color: transparent !important;
+    -fx-background-insets: 0, 1, 2 !important;
+}
+
+/* --- СТИЛІЗАЦІЯ ШАПКИ МЕНЮ (TABPANE) --- */
+.tab-pane {
+    -fx-tab-min-width: 150px;
+    -fx-tab-max-width: 240px;
+    -fx-tab-min-height: 46px;
+    -fx-tab-max-height: 46px;
+}
+.tab-pane .tab-header-area {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 6px 16px 0 16px;
+}
+.tab-pane .tab-header-background {
+    -fx-background-color: transparent;
+}
+.tab-pane .headers-region {
+    -fx-effect: null;
+}
+
+/* --- СТАН ВКЛАДОК МЕНЮ (НЕАКТИВНІ, НАВЕДЕННЯ, КЛІК) --- */
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px 6px 0 0;
+    -fx-padding: 0 22px 0 22px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0 0 0 0 !important;
+}
+.tab .tab-label {
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+.tab-pane .tab:hover {
+    -fx-background-color: #fff7ed;
+}
+.tab-pane .tab:hover .tab-label {
+    -fx-text-fill: #f97316;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: linear-gradient(to right, #ff7e40, #ef4444) !important;
+    -fx-background-insets: 0 0 0 0 !important;
+    -fx-border-color: transparent !important;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #ffffff !important;
+}
+.tab-pane .tab:focused, .tab-pane .tab :focused, .tab-pane .tab .tab-container:focused {
+    -fx-focus-color: transparent !important;
+    -fx-faint-focus-color: transparent !important;
+    -fx-background-insets: 0 0 0 0 !important;
+}
+
+/* --- КНОПКИ ТА ПОЛЯ ВВЕДЕННЯ ДЛЯ СТОРІНОК --- */
+.button-primary {
+    -fx-background-color: linear-gradient(to right, #ff7e40, #ef4444);
+    -fx-background-radius: 6px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0;
+}
+.button-primary:hover {
+    -fx-background-color: linear-gradient(to right, #ea580c, #dc2626);
+}
+.button-primary:pressed {
+    -fx-background-color: linear-gradient(to right, #c2410c, #b91c1c);
+}
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 8px 12px;
+}
+.text-field:focused {
+    -fx-border-color: #ef4444;
+    -fx-border-width: 1.5px;
+}

@@ -1,0 +1,84 @@
+/* Глобальні налаштування */
+.root {
+    -fx-background-color: #ffffff;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Бічна панель навігації */
+.sidebar {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 1 0 0; /* Лінія тільки праворуч */
+    -fx-padding: 20px 10px;
+}
+
+/* Кнопки меню у бічній панелі */
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #475569;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+.menu-button:hover {
+    -fx-background-color: #ffedd5; /* Дуже ніжний помаранчевий відтінок */
+    -fx-text-fill: #ea580c;
+}
+.menu-button:selected, .menu-button .active {
+    -fx-background-color: #f97316;
+    -fx-text-fill: #ffffff;
+}
+
+/* Головні помаранчеві кнопки (Дії, Оплати, Збереження) */
+.button-primary {
+    -fx-background-color: #f97316;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+.button-primary:hover {
+    -fx-background-color: #ea580c;
+}
+
+/* Сучасні текстові поля */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6px;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 8px 12px;
+}
+.text-field:focused {
+    -fx-border-color: #f97316;
+    -fx-border-width: 1.5px;
+}
+
+/* Акуратні світлі таблиці даних */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6px;
+}
+.table-view .column-header-background {
+    -fx-background-color: #f1f5f9;
+}
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+    -fx-size: 38px;
+}
+.table-row-cell:filled:hover {
+    -fx-background-color: #ffedd5;
+}
+.table-row-cell:selected {
+    -fx-background-color: #f97316;
+    -fx-text-fill: #ffffff;
+}

@@ -1,0 +1,230 @@
+
+
+/* --- СВІТЛА ТЕМА (За замовчуванням) --- */
+.light-theme {
+    -fx-base-bg: #f1f5f9;              /* Головний фон сторінок */
+    -fx-card-bg: #ffffff;              /* Фон карток, панелей, таблиць */
+    -fx-text-main: #0f172a;            /* Основний контрастний текст (ЧОРНИЙ) */
+    -fx-text-muted: #475569;           /* Приглушений текст */
+    -fx-border-color-custom: #e2e8f0;   /* Колір меж та ліній розподілу */
+    -fx-input-bg: #ffffff;             /* Фон полів введення */
+    -fx-input-border: #cbd5e1;         /* Межа полів введення */
+    -fx-table-header-bg: #f8fafc;      /* Фон заголовків таблиці */
+    -fx-tab-header-area-bg: #ffffff;   /* Фон панелі вкладок головного меню */
+}
+
+/* --- ТЕМНА ТЕМА (Глибокий Dark Mode) --- */
+.dark-theme {
+    -fx-base-bg: #090d16;              /* Антрацитовий глибокий фон сторінок */
+    -fx-card-bg: #131c2e;              /* Графітовий фон карток та таблиць */
+    -fx-text-main: #f8fafc;            /* Світлий основний текст (БІЛИЙ) */
+    -fx-text-muted: #94a3b8;           /* Приглушений світлий текст */
+    -fx-border-color-custom: #222f43;   /* Темні лінії розподілу */
+    -fx-input-bg: #1a2438;             /* Темний фон полів введення */
+    -fx-input-border: #2e3d56;         /* Межа полів введення у темній темі */
+    -fx-table-header-bg: #1c273c;      /* Фон заголовків таблиці */
+    -fx-tab-header-area-bg: #131c2e;   /* Фон панелі вкладок головного меню */
+}
+
+
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+.root-container {
+    -fx-background-color: -fx-base-bg;
+}
+
+/* Глобальні заголовки та мікро-лейбли на сторінках */
+.page-title { -fx-font-size: 26px; -fx-font-weight: 800; -fx-text-fill: -fx-text-main; }
+.section-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: -fx-text-main; -fx-padding: 12px 0 0 0; }
+
+.light-theme .label, .light-theme .text { -fx-text-fill: -fx-text-main; }
+.dark-theme .label, .dark-theme .text { -fx-text-fill: -fx-text-main; }
+
+/* Вимикання дефолтного синього фокусу JavaFX скрізь */
+.root *:focused, .tab-pane *:focused, .tab:focused, .tab :focused, .table-view *:focused, .scroll-pane *:focused {
+    -fx-focus-color: transparent !important;
+    -fx-faint-focus-color: transparent !important;
+    -fx-background-insets: 0 !important;
+}
+.dialog-pane, .stage, .vbox, .table-view, .scroll-pane, .tab-pane {
+    -fx-box-border: transparent !important;
+    -fx-inner-border: transparent !important;
+}
+
+/* --- ВЕРХНЄ МЕНЮ ВКЛАДОК --- */
+.tab-pane { -fx-tab-min-width: 150px; -fx-tab-max-width: 240px; -fx-tab-min-height: 46px; -fx-tab-max-height: 46px; }
+.tab-pane .tab-header-area {
+    -fx-background-color: -fx-tab-header-area-bg;
+    -fx-border-color: -fx-border-color-custom;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 6px 16px 0 16px;
+}
+.tab-pane .tab-header-background { -fx-background-color: transparent; }
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px 6px 0 0;
+    -fx-padding: 0 22px 0 22px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0 !important;
+}
+.tab .tab-label { -fx-text-fill: -fx-text-muted !important; -fx-font-weight: bold; -fx-font-size: 13px; }
+.tab-pane .tab:hover { -fx-background-color: rgba(239, 68, 68, 0.08); }
+.tab-pane .tab:hover .tab-label { -fx-text-fill: #ef4444 !important; }
+.tab-pane .tab:selected {
+    -fx-background-color: linear-gradient(to right, #ff7e40, #ef4444) !important;
+    -fx-border-color: transparent !important;
+}
+.tab-pane .tab:selected .tab-label { -fx-text-fill: #ffffff !important; }
+
+/* --- АНАЛІТИЧНІ ТА СТРУКТУРНІ КАРТКИ --- */
+.panel-card {
+    -fx-background-color: -fx-card-bg;
+    -fx-padding: 22px;
+    -fx-background-radius: 12px;
+    -fx-border-color: -fx-border-color-custom;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+.panel-card .label { -fx-text-fill: -fx-text-main !important; }
+
+.panel-card-accent-purple { -fx-background-color: -fx-card-bg; -fx-border-color: #8b5cf6; -fx-border-width: 1px 1px 1px 6px; -fx-border-radius: 12px; -fx-background-radius: 12px; }
+.panel-card-accent-purple .label { -fx-text-fill: -fx-text-main !important; }
+
+.panel-card-accent-orange { -fx-background-color: -fx-card-bg; -fx-border-color: #f97316; -fx-border-width: 1px 1px 1px 6px; -fx-border-radius: 12px; -fx-background-radius: 12px; }
+.panel-card-accent-orange .label { -fx-text-fill: -fx-text-main !important; }
+
+/* Картки KPI верхнього рівня (Текст завжди темний на світлому фоні) */
+.kpi-card-default {
+    -fx-background-color: #ffffff !important;
+    -fx-padding: 20px 16px; -fx-background-radius: 8px !important;
+    -fx-border-color: #cbd5e1 !important; -fx-border-width: 1px 1px 1px 6px !important; -fx-border-radius: 8px !important;
+}
+.kpi-card-default .label { -fx-text-fill: #0f172a !important; }
+.kpi-card-default .kpi-card-title { -fx-text-fill: #475569 !important; }
+.kpi-card-default .kpi-card-value { -fx-text-fill: #0f172a !important; -fx-font-weight: 800; }
+.kpi-card-default .kpi-card-progress { -fx-text-fill: #64748b !important; }
+
+.heatmap-red { -fx-background-color: #fee2e2 !important; -fx-border-color: #ef4444 !important; }
+.heatmap-red .label { -fx-text-fill: #991b1b !important; }
+.heatmap-yellow { -fx-background-color: #fef3c7 !important; -fx-border-color: #f59e0b !important; }
+.heatmap-yellow .label { -fx-text-fill: #92400e !important; }
+.heatmap-green { -fx-background-color: #dcfce7 !important; -fx-border-color: #16a34a !important; }
+.heatmap-green .label { -fx-text-fill: #166534 !important; }
+
+/* --- ЕЛЕМЕНТИ КОМЕРЦІЙНОГО ВВЕДЕННЯ --- */
+.text-field {
+    -fx-background-color: -fx-input-bg; -fx-border-color: -fx-input-border; -fx-border-width: 1px;
+    -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 8px 12px; -fx-text-fill: -fx-text-main; -fx-font-size: 13px;
+}
+.text-field:focused { -fx-border-color: #ef4444 !important; }
+.combo-box {
+    -fx-background-color: -fx-input-bg; -fx-border-color: -fx-input-border; -fx-border-width: 1px;
+    -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 4px 8px;
+}
+.combo-box .list-cell { -fx-text-fill: #0f172a; }
+
+.table-view {
+    -fx-background-color: -fx-card-bg; -fx-border-color: -fx-border-color-custom; -fx-border-width: 1px; -fx-border-radius: 8px; -fx-background-radius: 8px; -fx-padding: 0;
+}
+.table-view .column-header-background { -fx-background-color: -fx-table-header-bg; -fx-border-color: -fx-border-color-custom; -fx-border-width: 0 0 1px 0; }
+.table-view .column-header { -fx-background-color: transparent; -fx-border-color: -fx-border-color-custom; -fx-border-width: 0 1px 0 0; -fx-size: 46px; }
+.table-view .column-header .label { -fx-text-fill: -fx-text-main !important; -fx-font-weight: bold; -fx-font-size: 13px; }
+.table-view .filler { -fx-background-color: transparent; }
+
+.table-row-cell { -fx-background-color: transparent; -fx-border-color: -fx-border-color-custom; -fx-border-width: 0 0 1px 0; }
+.table-row-cell:filled:hover { -fx-background-color: rgba(241, 245, 249, 0.08); }
+
+/* Фарбуємо голий текст у клітинках вітрини (ID, Товар, Ціна) строго за кольором теми */
+.table-cell {
+    -fx-padding: 0 !important;
+    -fx-border-color: -fx-border-color-custom;
+    -fx-text-fill: -fx-text-main !important;
+}
+.table-cell .text {
+    -fx-fill: -fx-text-main !important;
+}
+
+/* Кольорові класи матриці менеджерів */
+.cell-heatmap-white { -fx-background-color: -fx-card-bg !important; -fx-text-fill: -fx-text-main !important; }
+.cell-heatmap-red { -fx-background-color: #dc2626 !important; -fx-text-fill: #ffffff !important; }
+.cell-heatmap-yellow { -fx-background-color: #f59e0b !important; -fx-text-fill: #000000 !important; }
+.cell-heatmap-green { -fx-background-color: #10b981 !important; -fx-text-fill: #ffffff !important; }
+
+/* Баджі товарної вітрини */
+.badge-stock { -fx-text-fill: #2563eb !important; -fx-background-color: rgba(37, 99, 235, 0.12); -fx-font-weight: bold; }
+.badge-reserve-zero { -fx-text-fill: #64748b !important; -fx-background-color: rgba(148, 163, 184, 0.12); }
+.badge-reserve-active { -fx-text-fill: #ea580c !important; -fx-background-color: rgba(234, 88, 12, 0.12); -fx-font-weight: bold; }
+
+
+.list-view, .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-text-main !important;
+}
+.list-cell .text {
+    -fx-fill: -fx-text-main !important;
+}
+/* Окремий фікс для текстових областей логів відомостей */
+.text-area {
+    -fx-control-inner-background: -fx-card-bg;
+    -fx-text-fill: -fx-text-main !important;
+}
+.text-area .text {
+    -fx-fill: -fx-text-main !important;
+}
+
+/* --- КНОПКИ ДІЙ UI --- */
+.button-primary { -fx-background-color: linear-gradient(to right, #ff7e40, #ef4444); -fx-background-radius: 6px; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-padding: 10px 22px; -fx-cursor: hand; }
+.button-secondary { -fx-background-color: -fx-card-bg; -fx-text-fill: -fx-text-main; -fx-font-weight: bold; -fx-border-color: -fx-input-border; -fx-border-width: 1px; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 8px 16px; -fx-cursor: hand; }
+.button-cart-active { -fx-background-color: #10b981; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 10px 22px; -fx-cursor: hand; }
+.button-danger { -fx-background-color: #ef4444; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 10px 22px; -fx-cursor: hand; }
+
+/* --- ГРАФІКИ ТА СПЕЦІАЛЬНІ БАДЖІ RUN RATE --- */
+.light-theme .forecast-badge-red { -fx-background-color: #fee2e2; -fx-text-fill: #991b1b; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+.dark-theme .forecast-badge-red { -fx-background-color: rgba(239, 68, 68, 0.25); -fx-text-fill: #f87171; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+.light-theme .forecast-badge-yellow { -fx-background-color: #fef3c7; -fx-text-fill: #92400e; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+.dark-theme .forecast-badge-yellow { -fx-background-color: rgba(245, 158, 11, 0.25); -fx-text-fill: #fbbf24; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+.light-theme .forecast-badge-green { -fx-background-color: #dcfce7; -fx-text-fill: #166534; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+.dark-theme .forecast-badge-green { -fx-background-color: rgba(16, 185, 129, 0.25); -fx-text-fill: #34d399; -fx-font-weight: bold; -fx-padding: 4 10; -fx-background-radius: 4; }
+
+.metric-value-green { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #10b981 !important; }
+.metric-value-gray { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: -fx-text-muted !important; }
+.metric-value-red { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #ef4444 !important; }
+
+.dark-theme .axis { -fx-tick-label-fill: -fx-text-main; -fx-axis-label-fill: -fx-text-main; }
+.dark-theme .chart-legend { -fx-background-color: -fx-card-bg; }
+.dark-theme .chart-legend-item { -fx-text-fill: -fx-text-main; }
+
+.section-heading-purple { -fx-text-fill: #a855f7 !important; -fx-font-weight: bold; }
+.section-heading-orange { -fx-text-fill: #f97316 !important; -fx-font-weight: bold; }
+.section-subheading-orange { -fx-font-weight: bold; -fx-text-fill: #ea580c !important; -fx-font-size: 13px; }
+.section-subheading-green { -fx-font-weight: bold; -fx-text-fill: #10b981 !important; -fx-font-size: 13px; }
+.section-subheading-purple { -fx-font-weight: bold; -fx-text-fill: #a855f7 !important; -fx-font-size: 13px; }
+.section-subheading-black { -fx-font-weight: bold; -fx-font-size: 13px; }
+.table-header-mimic { -fx-font-weight: bold; }
+
+
+
+/* Жорстке фарбування внутрішнього тексту комірок таблиці */
+.dark-theme .table-view .table-cell {
+    -fx-text-fill: #ffffff !important;
+}
+.dark-theme .table-view .table-row-cell .text {
+    -fx-fill: #ffffff !important;
+}
+
+.light-theme .table-view .table-cell {
+    -fx-text-fill: #0f172a !important;
+}
+.light-theme .table-view .table-row-cell .text {
+    -fx-fill: #0f172a !important;
+}
+
+/* Фікс фону для вікна кошика у темній темі */
+.dark-theme .dialog-pane, .dark-theme .vbox, .dark-theme .grid-pane {
+    -fx-background-color: #131c2e;
+}
+.dark-theme .dialog-pane .label, .dark-theme .vbox .label, .dark-theme .grid-pane .label {
+    -fx-text-fill: #f8fafc !important;
+}

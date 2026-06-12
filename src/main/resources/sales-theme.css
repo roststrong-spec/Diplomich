@@ -1,0 +1,143 @@
+/* --- 1. ТЕКСТОВІ СТИЛІ ТА СТАТУСИ --- */
+.page-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+}
+.section-subheading-black { -fx-font-weight: bold; -fx-text-fill: #0f172a; -fx-font-size: 13px; }
+.section-subheading-green { -fx-font-weight: bold; -fx-text-fill: #16a34a; -fx-font-size: 13px; }
+.section-subheading-purple { -fx-font-weight: bold; -fx-text-fill: #6d28d9; -fx-font-size: 13px; }
+.section-subheading-orange { -fx-font-weight: bold; -fx-text-fill: #ea580c; -fx-font-size: 13px; }
+.conclusion-label { -fx-font-size: 13px; -fx-font-weight: bold; }
+.metric-value-green { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #16a34a; }
+.metric-value-red { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #dc2626; }
+
+/* --- 2. ЕЛЕМЕНТИ КЕРУВАННЯ (ФІЛЬТРИ ТА ВВЕДЕННЯ) --- */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+}
+.text-field:focused {
+    -fx-border-color: #3498db !important;
+    -fx-effect: dropshadow(three-pass-box, rgba(52, 152, 219, 0.1), 8, 0, 0, 0) !important;
+}
+
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 4px 8px;
+}
+
+/* --- 3. СТРУКТУРНІ КАРТКИ ТА ПАНЕЛІ --- */
+.panel-card {
+    -fx-background-color: #ffffff;
+    -fx-padding: 16px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+}
+.panel-card-accent-orange {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20px;
+    -fx-background-radius: 12px;
+    -fx-border-color: #f97316;
+    -fx-border-width: 1px 1px 1px 6px;
+    -fx-border-radius: 12px;
+}
+
+/* --- 4. КНОПКИ ДІЙ UI --- */
+.button-primary {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+.button-primary:hover { -fx-background-color: #2980b9; }
+
+.button-secondary {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.button-secondary:hover { -fx-background-color: #f8fafc; }
+
+.button-cart-active {
+    -fx-background-color: #10b981;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+.button-cart-active:hover { -fx-background-color: #059669; }
+
+.button-danger {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+.button-danger:hover { -fx-background-color: #dc2626; }
+
+/* --- 5. ТАБЛИЦІ ТА СТИЛЬНІ ЦИФРОВІ БАДЖІ --- */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+.table-cell {
+    -fx-alignment: CENTER;
+}
+
+/* Пастельний синій бадж для Центрального Складу */
+.badge-stock {
+    -fx-text-fill: #2563eb;
+    -fx-font-weight: 800;
+    -fx-background-color: #eff6ff;
+    -fx-background-radius: 4px;
+    -fx-padding: 4px 8px;
+}
+
+/* Пастельні баджі для контролю Резерву */
+.badge-reserve-zero {
+    -fx-text-fill: #64748b;
+    -fx-font-weight: bold;
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 4px;
+    -fx-padding: 4px 8px;
+}
+.badge-reserve-active {
+    -fx-text-fill: #ea580c;
+    -fx-font-weight: 800;
+    -fx-background-color: #fff7ed;
+    -fx-background-radius: 4px;
+    -fx-padding: 4px 8px;
+}
+
+/* --- 6. ЛІКВІДАЦІЯ СИНІХ МЕЖ ВІКОН ТА ТАБЛИЦЬ --- */
+.dialog-pane, .stage, .vbox, .table-view, .scroll-pane {
+    -fx-box-border: transparent !important;
+    -fx-inner-border: transparent !important;
+}
